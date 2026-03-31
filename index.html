@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Priyanshi 🎉</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+    background:linear-gradient(135deg,#14141f,#2c1f2f,#1f2c2f);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    overflow-y:auto;
+}
+
+/* Gift Box */
+.gift-box{
+    width:200px;
+    height:200px;
+    background:#ffafcc;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    z-index:10;
+    border-radius:20px;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    animation:bounce 2s infinite;
+}
+
+.gift-lid{
+    position:absolute;
+    width:210px;
+    height:60px;
+    background:#ff8fab;
+    top:-40px;
+    border-radius:10px;
+    transition:1s;
+}
+
+.open .gift-lid{
+    transform:translateY(-120px) rotate(-15deg);
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);} 
+    50%{transform:translateY(-15px);} }
+
+/* Card */
+.card{
+    width:420px;
+    min-height:650px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    border-radius:25px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
+    padding:30px;
+    text-align:center;
+    color:white;
+    position:relative;
+    z-index:5;
+    opacity:0;
+    transform:scale(0.5);
+    transition:1s;
+}
+
+.card.show{
+    opacity:1;
+    transform:scale(1);
+}
+
+h1{
+    font-family:'Pacifico',cursive;
+    font-size:30px;
+    color:#ffd6a5;
+}
+
+.subtitle{
+    font-size:14px;
+    opacity:0.8;
+    margin-bottom:15px;
+}
+
+.message{
+    font-size:14px;
+    line-height:1.7;
+    margin-top:15px;
+    word-wrap:break-word;
+}
+
+/* Animated Cake */
+.cake{
+    margin:15px auto;
+    width:80px;
+    height:80px;
+    position:relative;
+}
+
+.layer{
+    width:80px;
+    height:20px;
+    background:#ffb3c1;
+    border-radius:5px;
+    position:absolute;
+}
+
+.layer:nth-child(1){top:40px;}
+.layer:nth-child(2){top:20px;background:#ffc8dd;}
+.layer:nth-child(3){top:0;background:#ffafcc;}
+
+.candle{
+    width:6px;
+    height:20px;
+    background:white;
+    position:absolute;
+    top:-20px;
+    left:37px;
+}
+
+.flame{
+    width:8px;
+    height:8px;
+    background:orange;
+    border-radius:50%;
+    position:absolute;
+    top:-28px;
+    left:35px;
+    animation:flicker 0.3s infinite alternate;
+}
+
+@keyframes flicker{
+    from{transform:scale(1);} to{transform:scale(1.3);} }
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#ffb3c1;
+    color:#1e1e2f;
+    cursor:pointer;
+}
+
+.hidden-msg{
+    margin-top:10px;
+    display:none;
+    font-size:13px;
+}
+
+.glow{
+    position:absolute;
+    width:200px;
+    height:200px;
+    background:radial-gradient(circle,#ffb3c1,transparent);
+    filter:blur(70px);
+    top:-50px;
+    right:-50px;
+}
+
+.glow2{
+    position:absolute;
+    width:150px;
+    height:150px;
+    background:radial-gradient(circle,#cdb4db,transparent);
+    filter:blur(60px);
+    bottom:-40px;
+    left:-40px;
+}
+
+.confetti{
+    position:absolute;
+    width:8px;
+    height:8px;
+    background:gold;
+    top:-10px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    to{transform:translateY(700px) rotate(360deg);} }
+
+</style>
+</head>
+
+<body>
+
+<div class="gift-box" onclick="openGift()" id="gift">
+    🎁
+    <div class="gift-lid"></div>
+</div>
+
+<div class="card" id="card">
+    <div class="glow"></div>
+    <div class="glow2"></div>
+
+    <h1>Happy Birthday Priyanshi 🎂</h1>
+    <div class="subtitle">To my dearest elder sister 💖</div>
+
+    <!-- Animated Cake -->
+    <div class="cake">
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="layer"></div>
+        <div class="candle"></div>
+        <div class="flame"></div>
+    </div>
+
+    <div class="message">
+        Dear Priyanshi,<br><br>
+        You are not just my friend, you are my guide, my support, and like my elder sister 💕<br><br>
+        May your life always be filled with happiness, success, peace, and endless smiles ✨<br>
+        May all your dreams come true and you achieve everything you desire 🌸<br><br>
+        Thank you for always being there for me, for supporting me and caring like a true sister 🫶<br><br>
+        Stay happy, keep shining, and never stop being the amazing person you are 💫
+    </div>
+
+    <button onclick="showMessage()">Open Special Message 💌</button>
+
+    <div class="hidden-msg" id="extra">
+        You mean the world to me 💖<br>
+        I am really lucky to have you in my life 🥹<br>
+        May this year bring you unlimited happiness and success 🎉<br>
+        Always keep smiling 😊✨
+    </div>
+</div>
+
+<script>
+function openGift(){
+    document.getElementById("gift").classList.add("open");
+    setTimeout(()=>{
+        document.getElementById("gift").style.display="none";
+        document.getElementById("card").classList.add("show");
+    },1000);
+}
+
+function showMessage(){
+    document.getElementById("extra").style.display="block";
+}
+
+function createConfetti(){
+    const c=document.createElement("div");
+    c.classList.add("confetti");
+    c.style.left=Math.random()*100+"vw";
+    c.style.animationDuration=(Math.random()*3+2)+"s";
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),5000);
+}
+
+setInterval(createConfetti,150);
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
